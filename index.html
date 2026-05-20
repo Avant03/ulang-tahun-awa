@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You ♡</title>
+  <meta name="description"
+    content="Selamat ulang tahun sayangku — a love letter written in light and motion." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+</head>
+
+<body>
+
+  <!-- Page Load Overlay -->
+  <div class="page-overlay" aria-hidden="true"></div>
+
+  <!-- Floating Particles -->
+  <div class="particles-container" aria-hidden="true"></div>
+
+  <!-- Falling Petals -->
+  <div class="petals-container" aria-hidden="true"></div>
+
+  <!-- Music Toggle -->
+  <button class="music-toggle muted" id="music-toggle" aria-label="Toggle background music" title="Toggle music">
+    <div class="sound-bars">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+  </button>
+
+  <!-- Background Music (replace src with your file) -->
+  <audio id="bg-music" loop preload="auto">
+    <!-- <source src="music.mp3" type="audio/mpeg" /> -->
+  </audio>
+
+  <!-- ============================================
+       HERO SECTION
+  ============================================ -->
+  <section class="hero" id="hero">
+    <!-- Soft glow -->
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <!-- Blooming Flower SVG -->
+    <div class="flower-container">
+      <svg class="flower-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <!-- Petals -->
+        <ellipse class="petal" cx="100" cy="60" rx="22" ry="45" fill="#f2c4c4" transform="rotate(0 100 100)"
+          opacity="0" />
+        <ellipse class="petal" cx="100" cy="60" rx="22" ry="45" fill="#f5d5c8" transform="rotate(45 100 100)"
+          opacity="0" />
+        <ellipse class="petal" cx="100" cy="60" rx="22" ry="45" fill="#e8a998" transform="rotate(90 100 100)"
+          opacity="0" />
+        <ellipse class="petal" cx="100" cy="60" rx="22" ry="45" fill="#fae8e0" transform="rotate(135 100 100)"
+          opacity="0" />
+        <ellipse class="petal" cx="100" cy="60" rx="22" ry="45" fill="#f2c4c4" transform="rotate(180 100 100)"
+          opacity="0" />
+        <ellipse class="petal" cx="100" cy="60" rx="22" ry="45" fill="#f5d5c8" transform="rotate(225 100 100)"
+          opacity="0" />
+        <ellipse class="petal" cx="100" cy="60" rx="22" ry="45" fill="#e8a998" transform="rotate(270 100 100)"
+          opacity="0" />
+        <ellipse class="petal" cx="100" cy="60" rx="22" ry="45" fill="#fae8e0" transform="rotate(315 100 100)"
+          opacity="0" />
+        <!-- Center -->
+        <circle class="center-circle" cx="100" cy="100" r="16" fill="#d4847c" opacity="0" />
+        <circle class="center-circle" cx="100" cy="100" r="9" fill="#c97b7b" opacity="0"
+          style="animation-delay: 2.8s" />
+        <circle class="center-circle" cx="100" cy="100" r="4" fill="#fae8e0" opacity="0"
+          style="animation-delay: 3s" />
+      </svg>
+    </div>
+
+    <!-- Hero Text -->
+    <div class="hero-text">
+      <h1>Untuk seseorang yang ngebuat hari aku<br />jadi jauh <em>lebih hidup</em></h1>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <span>scroll</span>
+      <div class="scroll-arrow">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 5 L12 19 M5 12 L12 19 L19 12" />
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SCROLL STORY SECTIONS
+  ============================================ -->
+
+  <!-- Story 1: Photo LEFT, Text RIGHT -->
+  <section class="story-section">
+    <div class="story-card" data-reveal>
+      <div class="story-card-image">
+        <div class="story-photo-frame">
+          <img src="IMG_1.jpeg" alt="Wanita cantik" loading="lazy" />
+        </div>
+      </div>
+      <div class="story-card-text">
+        <p>Wanita <span class="accent">cantik dan imut</span> dengan segala tingkahnya</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story 2: Text LEFT, Photo RIGHT -->
+  <section class="story-section">
+    <div class="story-card reverse" data-reveal>
+      <div class="story-card-image">
+        <div class="story-photo-frame">
+          <img src="IMG_2.jpeg" alt="Lucu nan gemesin" loading="lazy" />
+        </div>
+      </div>
+      <div class="story-card-text">
+        <p>Lucu nan gemesin yang hari ini <span class="accent">bertambah umur</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story 3: Photo LEFT, Text RIGHT -->
+  <section class="story-section">
+    <div class="story-card" data-reveal>
+      <div class="story-card-image">
+        <div class="story-photo-frame">
+          <img src="IMG_3.jpeg" alt="Kadang cemberut" loading="lazy" />
+        </div>
+      </div>
+      <div class="story-card-text">
+        <p>Walaupun kadang <span class="accent">cemberut</span> yang bikin mengkerut</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story 4: Text LEFT, Photo RIGHT -->
+  <section class="story-section">
+    <div class="story-card reverse" data-reveal>
+      <div class="story-card-image">
+        <div class="story-photo-frame">
+          <img src="IMG_4.jpeg" alt="Menebarkan pesona" loading="lazy" />
+        </div>
+      </div>
+      <div class="story-card-text">
+        <p>Tapi wanita cantikku selalu punya cara untuk <span class="accent">menebarkan pesonanya</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FINAL SECTION
+  ============================================ -->
+  <section class="final-section" id="final">
+    <!-- Photo -->
+    <div class="photo-wrapper" data-reveal>
+      <div class="photo-frame">
+        <img src="IMG_5.jpeg" alt="Kita berdua" loading="lazy" />
+      </div>
+    </div>
+
+    <!-- Caption -->
+    <div class="final-caption">
+      <h2>Selamat ulang tahun sayangku.<br />home is wherever <em>I'm with you</em>. <span class="heart-icon">♡</span></h2>
+    </div>
+
+    <!-- Replay Button -->
+    <button class="replay-btn" id="replay-btn">
+      ↻ Replay Memories
+    </button>
+  </section>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
